@@ -14,11 +14,11 @@ Check out my channels on [YouTube](https://www.youtube.com/@econdojo), [Discord]
 
 ## News
 
-* Learning the Macroeconomic Language [[PDF](https://github.com/econdojo/papers/blob/main/pdf/dsgeGPT.pdf)], with Siddhartha Chib and Zhixun Zhang, manuscript, 2026
+* Learning the Macroeconomic Language [[PDF](https://github.com/econdojo/papers/blob/main/pdf/dsgeGPT.pdf)], with Siddhartha Chib and Zhixun Zhang, revision requested at *Journal of Business & Economic Statistics*, 2026
 * Policy Rule Regressions with Survey Data [[PDF](https://github.com/econdojo/papers/blob/main/pdf/PolicyRegress.pdf)], with Leifei Lyu and Zheliang Zhu, revised and resubmitted at *Journal of Economic Dynamics and Control*, 2025
 * Forecasting the Forecasts of Others on Social Networks [[PDF](https://github.com/econdojo/papers/blob/main/pdf/ffo_net.pdf)], with Leifei Lyu, manuscript, 2025
 * Appetite for Treasuries, Debt Cycles, and Fiscal Inflation [[PDF](https://github.com/econdojo/papers/blob/main/pdf/BinUtil.pdf)], *Macroeconomic Dynamics*, 2026
-* [Rocket Lab financial results](https://investors.rocketlabcorp.com/financial-information/quarterly-results)
+* Financial Results of [Rocket Lab](https://investors.rocketlabcorp.com/financial-information/quarterly-results), [AMD](https://ir.amd.com), [SpaceX](https://ir.spacex.com/investors/default.aspx)
 
 ## Links
 
